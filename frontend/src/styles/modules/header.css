@@ -38,6 +38,8 @@
     display: flex;
     align-items: center;
 
+    font-family: var(--font-neuelight), Arial, sans-serif;
+
     gap: var(--spacing-xs);
     font-size: var(--font-size-md);
     color: var(--color-text-secondary);
