@@ -1,0 +1,54 @@
+@font-face {
+    font-family: 'TransitProBold';
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url('/fonts/TransitPro-Bold.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'HelveticaNeue';
+    font-style: normal;
+    font-weight: normal;
+    src: url('/fonts/helveticaneue.woff2') format('woff2');
+}
+
+:root {
+    --font-primary: "HelveticaNeue", Arial, sans-serif;
+    --font-display: "TransitProBold", Arial, sans-serif;
+
+    --font-size-sm: 14px;
+    --font-size-md: 16px;
+    --font-size-lg: 18px;
+    --font-size-xl: 22px;
+    --font-size-2xl: 28px;
+    --font-size-3xl: 32px;
+    --font-size-4xl: 48px;
+    --font-size-5xl: 56px;
+
+}
+
+body {
+    font-family: var(--font-primary), Arial, sans-serif;
+    font-size: var(--font-size-md);
+    line-height: 1.5;
+
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    line-height: 1.15;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}

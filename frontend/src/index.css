@@ -1,16 +1,14 @@
-@import "tailwindcss";
+/* External libraries */
+
 @import "maplibre-gl/dist/maplibre-gl.css";
 
-html,
-body,
-#root {
-    width: 100%;
-    height: 100%;
-    margin: 0;
-}
+@import "styles/modules/header.css";
+@import "styles/modules/sidebar.css";
+@import "styles/modules/map.css";
 
-body {
-    font-family: Arial, sans-serif;
-    background: beige;
-    color: dimgray;
-}
+@import "./styles/ui/layout.css";
+
+@import "./styles/variables.css";
+@import "./styles/fonts.css";
+@import "./styles/global.css";
+

@@ -1,0 +1,75 @@
+/* ---------------------------------------- */
+/* Reset                                    */
+/* ---------------------------------------- */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+    width: 100%;
+    height: 100%;
+
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--color-background);
+    color: var(--color-text-primary);
+
+    overflow: hidden;
+}
+
+/* ---------------------------------------- */
+/* Typography reset                         */
+/* ---------------------------------------- */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+    margin: 0;
+    padding: 0;
+}
+
+/* ---------------------------------------- */
+/* Buttons                                  */
+/* ---------------------------------------- */
+
+button {
+    color: inherit;
+    cursor: pointer;
+}
+
+button:focus-visible {
+    outline: 2px solid var(--color-text-secondary);
+    outline-offset: 3px;
+}
+
+/* ---------------------------------------- */
+/* Lists                                    */
+/* ---------------------------------------- */
+
+ul,
+ol {
+    margin: 0;
+    padding: 0;
+
+    list-style: none;
+}
+
+/* ---------------------------------------- */
+/* Links                                    */
+/* ---------------------------------------- */
+
+a {
+    color: inherit;
+}

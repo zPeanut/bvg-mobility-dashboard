@@ -1,0 +1,74 @@
+/* ---------------------------------------- */
+/* Application                              */
+/* ---------------------------------------- */
+
+.app {
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+    height: 100dvh;
+
+    overflow: hidden;
+}
+
+/* ---------------------------------------- */
+/* Main content                             */
+/* ---------------------------------------- */
+
+.app-main {
+    position: relative;
+
+    display: flex;
+    flex: 1;
+
+    min-width: 0;
+    min-height: 0;
+
+    overflow: hidden;
+}
+
+/* ---------------------------------------- */
+/* Map wrapper                              */
+/* ---------------------------------------- */
+
+.map-wrapper {
+    position: relative;
+
+    flex: 1;
+
+    min-width: 0;
+    min-height: 0;
+
+    overflow: hidden;
+}
+
+/* ---------------------------------------- */
+/* Reusable icon button                     */
+/* ---------------------------------------- */
+
+.icon-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 32px;
+    height: 32px;
+
+    padding: 0;
+
+    border: none;
+    border-radius: var(--radius-sm);
+
+    background-color: transparent;
+    color: var(--color-text-secondary);
+
+    transition:
+            background-color var(--transition-fast),
+            color var(--transition-fast);
+}
+
+.icon-button:hover {
+    background-color: var(--color-hover);
+    color: var(--color-text-primary);
+}
