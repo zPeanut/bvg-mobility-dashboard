@@ -1,21 +1,31 @@
 @font-face {
     font-family: 'TransitProBold';
     font-style: normal;
-    font-weight: 700;
     font-display: swap;
     src: url('/fonts/TransitPro-Bold.woff2') format('woff2');
 }
 
 @font-face {
     font-family: 'HelveticaNeue';
-    font-style: normal;
-    font-weight: normal;
     src: url('/fonts/helveticaneue.woff2') format('woff2');
 }
 
+@font-face {
+    font-family: 'HelveticaNeueLight';
+    src: url('/fonts/helveticaneue-light.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'HelveticaNeueBold';
+    src: url('/fonts/helveticaneue-bold.woff2') format('woff2');
+}
+
 :root {
-    --font-primary: "HelveticaNeue", Arial, sans-serif;
-    --font-display: "TransitProBold", Arial, sans-serif;
+    --font-neue: "HelveticaNeue", Arial, sans-serif;
+    --font-neuelight: "HelveticaNeueLight", Arial, sans-serif;
+    --font-neuebold: "HelveticaNeueBold", Arial, sans-serif;
+
+    --font-transitbold: "TransitProBold", Arial, sans-serif;
 
     --font-size-sm: 14px;
     --font-size-md: 16px;
@@ -29,7 +39,7 @@
 }
 
 body {
-    font-family: var(--font-primary), Arial, sans-serif;
+    font-family: var(--font-neue), Arial, sans-serif;
     font-size: var(--font-size-md);
     line-height: 1.5;
 
