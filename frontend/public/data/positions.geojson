@@ -1,0 +1,73 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "feed_timestamp": 1792159432,
+    "mode": "simulation",
+    "line": "M45"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.324392,
+          52.510313
+        ]
+      },
+      "properties": {
+        "id": 1,
+        "vehicle_id": "M45-1",
+        "delay": 0,
+        "line": "M45",
+        "direction": "westbound",
+        "destination": "Johannesstift",
+        "next_stop": "U Ernst-Reuter-Platz",
+        "passengers": 24,
+        "position_source": "simulation"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.308813,
+          52.516683
+        ]
+      },
+      "properties": {
+        "id": 2,
+        "vehicle_id": "M45-2",
+        "delay": 120,
+        "line": "M45",
+        "direction": "eastbound",
+        "destination": "Hertzallee",
+        "next_stop": "Warburgzeile",
+        "passengers": 36,
+        "position_source": "simulation"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.291723,
+          52.519067
+        ]
+      },
+      "properties": {
+        "id": 3,
+        "vehicle_id": "M45-3",
+        "delay": -420,
+        "line": "M45",
+        "direction": "eastbound",
+        "destination": "S+U Zoologischer Garten",
+        "next_stop": "Klausenerplatz",
+        "passengers": 18,
+        "position_source": "simulation"
+      }
+    }
+  ]
+}
