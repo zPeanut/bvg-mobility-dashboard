@@ -1,8 +1,4 @@
-import type {
-    FeatureCollection,
-    LineString,
-    Point
-} from "geojson";
+import type { FeatureCollection, LineString, Point } from "geojson";
 
 export type Route = FeatureCollection<LineString | Point>;
 
@@ -14,6 +10,7 @@ export interface vehicleProperties {
     trip_id?:       string;
     line?:          string;
     direction?:     string;
+    destination?:   string;
     next_stop?:     string;
 
     passengers?:    number;
@@ -49,4 +46,3 @@ export function delayLabel(seconds: number | null) {
         (seconds > 0 ? "+" : "") + Math.round(seconds / 60) + " min"
     );
 }
-

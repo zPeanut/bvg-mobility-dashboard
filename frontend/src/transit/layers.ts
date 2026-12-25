@@ -1,23 +1,11 @@
 import * as maplibregl from "maplibre-gl";
-
 import { useTransit } from "./store";
-
 import { createVehicleMarkers } from "./vehicles";
+import { cssValue, cssNumber } from "./styles";
+import { vehicleKey } from "./types";
+import { createBusCard } from "./bus-card";
+import type { Positions, Route } from "./types";
 
-import {
-    cssValue,
-    cssNumber,
-} from "./styles";
-
-import {
-    delayLabel,
-    vehicleKey,
-} from "./types";
-
-import type {
-    Positions,
-    Route,
-} from "./types";
 
 function drawRoute(map: maplibregl.Map) {
     map.addLayer({
@@ -79,11 +67,8 @@ function drawStops(map: maplibregl.Map) {
 
         paint: {
             "circle-radius": cssNumber("stop-radius"),
-
             "circle-color": cssValue("stop-color"),
-
             "circle-stroke-color": cssValue("stop-border-color"),
-
             "circle-stroke-width": cssNumber("stop-border-width"),
         },
     });
@@ -103,7 +88,6 @@ export function installLayers(
     // Draw route and stops
 
     drawRoute(map);
-
     drawStops(map);
 
     // Initialize vehicle markers
@@ -113,9 +97,14 @@ export function installLayers(
     // Initialize popup
 
     const popup = new maplibregl.Popup({
-        offset: 18,
+        offset: 40,
+        className: "bus-popup",
+        maxWidth: "min(280px, 85vw)",
         closeOnClick: false,
     });
+
+    const card = createBusCard();
+    popup.setDOMContent(card.element);
 
     popup.on("close", () => {
         useTransit.setState({
@@ -132,8 +121,7 @@ export function installLayers(
             vehicles.update(frame, selected);
 
             const match = frame.features.find(
-                (feature) =>
-                    vehicleKey(feature.properties) === selected
+                (feature) => vehicleKey(feature.properties) === selected
             );
 
             if (!match) {
@@ -146,16 +134,8 @@ export function installLayers(
 
             const [lng, lat] = match.geometry.coordinates;
 
-            const properties = match.properties;
-
-            const name =
-                properties.vehicle_id ?? "M45-" + selected;
-
-            popup
-                .setLngLat([lng, lat])
-                .setText(
-                    name + " · " + delayLabel(properties.delay)
-                );
+            card.update(match.properties);
+            popup.setLngLat([lng, lat]);
 
             if (!popup.isOpen()) {
                 popup.addTo(map);
@@ -178,10 +158,7 @@ export function installLayers(
     };
 }
 
-export function publish(
-    frame: Positions,
-    status: string
-) {
+export function publish(frame: Positions, status: string) {
     const features = frame.features.filter(
         ({ geometry }) => {
             const [lng, lat] = geometry.coordinates;

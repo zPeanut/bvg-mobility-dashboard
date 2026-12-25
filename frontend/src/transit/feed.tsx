@@ -1,37 +1,21 @@
 import type { Map } from "maplibre-gl";
-
-import {
-    installLayers,
-    publish,
-} from "./layers";
-
+import { installLayers, publish } from "./layers";
 import { useTransit } from "./store.ts";
+import type { Positions, Route} from "./types.ts";
 
-import type {
-    Positions,
-    Route,
-} from "./types.ts";
 
-async function read<T>(
-    path: string,
-    signal: AbortSignal
-): Promise<T> {
-    const response = await fetch(path, {
-        signal,
-    });
+async function read<T>(path: string, signal: AbortSignal): Promise<T> {
+    const response = await fetch(path, { signal });
 
     if (!response.ok) {
-        throw new Error(
-            path + " returned " + response.status
-        );
+        throw new Error(path + " returned " + response.status);
     }
 
     return response.json();
 }
 
 export function connect(map: Map) {
-    const controller =
-        new AbortController();
+    const controller = new AbortController();
 
     const signal = controller.signal;
 
@@ -39,10 +23,7 @@ export function connect(map: Map) {
     let stopFeed: () => void = () => {};
 
     async function start() {
-        const route = await read<Route>(
-            "/data/route.geojson",
-            signal
-        );
+        const route = await read<Route>("/data/route.geojson", signal);
 
         if (signal.aborted) {
             return;
@@ -50,11 +31,7 @@ export function connect(map: Map) {
 
         unsubscribe = installLayers(map, route);
 
-        const initial =
-            await read<Positions>(
-                "/data/positions.geojson",
-                signal
-            );
+        const initial = await read<Positions>("/data/positions.geojson", signal);
 
         if (signal.aborted) {
             return;
@@ -72,9 +49,7 @@ export function connect(map: Map) {
 
         console.error(error);
 
-        useTransit.setState({
-            status: "Data error",
-        });
+        useTransit.setState({ status: "Data error" });
     });
 
     return () => {

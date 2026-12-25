@@ -1,12 +1,9 @@
 import * as maplibregl from "maplibre-gl";
-
 import metroBusUrl from "../assets/icons/logo-metro.svg";
-
 import { useTransit } from "./store";
-
 import { vehicleKey } from "./types";
-
 import type { Positions } from "./types";
+
 
 function scheduleStatus(delay: number | null): string {
     if (delay == null) {
