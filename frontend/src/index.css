@@ -8,6 +8,7 @@
 
 @import "./styles/ui/layout.css";
 @import "./styles/ui/vehicle-list.css";
+@import "./styles/ui/stop-list.css";
 
 @import "./styles/variables.css";
 @import "./styles/fonts.css";

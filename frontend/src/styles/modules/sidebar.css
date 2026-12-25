@@ -208,3 +208,74 @@
         box-shadow: var(--shadow-lg);
     }
 }
+
+/* ---------------------------------------- */
+/* Sidebar tabs                             */
+/* ---------------------------------------- */
+
+.sidebar-tabs {
+    position: sticky;
+
+    top: 0;
+
+    display: flex;
+    align-items: center;
+
+    gap: var(--spacing-2xl);
+
+    background-color: var(--color-sidebar);
+
+    border-bottom: 1px solid var(--color-border);
+
+    z-index: 2;
+}
+
+.sidebar-tab {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+
+    height: 46px;
+
+    padding: 0;
+
+    border: none;
+
+    background-color: transparent;
+
+    font-family: var(--font-neue);
+    font-size: var(--font-size-sm);
+
+    color: var(--color-text-secondary);
+
+    cursor: pointer;
+
+    transition: color var(--transition-fast);
+}
+
+.sidebar-tab:hover {
+    color: var(--color-text-primary);
+}
+
+/* ---------------------------------------- */
+/* Active tab                               */
+/* ---------------------------------------- */
+
+.sidebar-tab[aria-pressed="true"] {
+    color: var(--color-text-primary);
+}
+
+.sidebar-tab[aria-pressed="true"]::after {
+    content: "";
+
+    position: absolute;
+
+    right: 0;
+    bottom: -1px;
+    left: 0;
+
+    height: 2px;
+
+    background-color: var(--color-bvg-yellow);
+}

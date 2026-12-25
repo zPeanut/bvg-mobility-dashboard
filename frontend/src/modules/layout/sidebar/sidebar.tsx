@@ -1,9 +1,14 @@
 import { PanelRightClose } from "lucide-react";
 import VehicleList from "../../vehicles/vehicle-list.tsx";
 import MetroBusIcon from "../../icons/metrobus.tsx";
+import { useState } from "react";
+import StopList from "./stop-list.tsx";
 
 
-export default function sidebar({ onClose }: { onClose: () => void }) {
+export default function Sidebar({ onClose }: { onClose: () => void }) {
+
+    const [tab, setTab] = useState<"vehicles" | "stops">("vehicles");
+
     return(
       <aside className="sidebar">
 
@@ -44,15 +49,31 @@ export default function sidebar({ onClose }: { onClose: () => void }) {
               </div>
           </section>
 
-          {/* Vehicle section */}
+          {/* Line information tabs */}
 
-          <section className = "sidebar-section">
-              <div className="sidebar-section-header">
-                <h3 className="sidebar-section">Vehicles</h3>
+          <section className="sidebar-section">
+
+              <div className="sidebar-tabs" role="group" aria-label="Line information">
+
+                  <button className="sidebar-tab" aria-pressed={tab === "vehicles"} onClick={() => setTab("vehicles")}>
+                      Vehicles
+                  </button>
+
+                  <button className="sidebar-tab" aria-pressed={tab === "stops"} onClick={() => setTab("stops")}>
+                      Stops
+                  </button>
+
               </div>
-          </section>
 
-          <VehicleList/>
+              {/* Active list */}
+
+              {tab === "vehicles" ? (
+                  <VehicleList />
+              ) : (
+                  <StopList />
+              )}
+
+          </section>
 
       </aside>
     );
