@@ -3,8 +3,8 @@
   "metadata": {
     "line": "M45",
     "directions": [
-      "eastbound",
-      "westbound"
+      "hinfahrt",
+      "rueckfahrt"
     ],
     "source": "VBB GTFS",
     "attribution": "VBB Verkehrsverbund Berlin-Brandenburg GmbH"
@@ -14,7 +14,7 @@
       "type": "Feature",
       "properties": {
         "line": "M45",
-        "direction": "eastbound",
+        "direction": "hinfahrt",
         "from": "Johannesstift",
         "to": "Hertzallee",
         "simulation": false
@@ -1417,7 +1417,7 @@
       "type": "Feature",
       "properties": {
         "line": "M45",
-        "direction": "westbound",
+        "direction": "rueckfahrt",
         "from": "Hertzallee",
         "to": "Johannesstift",
         "simulation": false
@@ -2985,7 +2985,7 @@
       "properties": {
         "name": "Johannesstift",
         "line": "M45",
-        "direction": "eastbound",
+        "direction": "hinfahrt",
         "sequence": 1
       },
       "geometry": {
@@ -3001,7 +3001,7 @@
       "properties": {
         "name": "Cautiusstr.",
         "line": "M45",
-        "direction": "eastbound",
+        "direction": "hinfahrt",
         "sequence": 2
       },
       "geometry": {
@@ -3017,7 +3017,7 @@
       "properties": {
         "name": "Mögeldorfer Weg",
         "line": "M45",
-        "direction": "eastbound",
+        "direction": "hinfahrt",
         "sequence": 3
       },
       "geometry": {
@@ -3033,7 +3033,7 @@
       "properties": {
         "name": "Klinkeplatz",
         "line": "M45",
-        "direction": "eastbound",
+        "direction": "hinfahrt",
         "sequence": 4
       },
       "geometry": {
@@ -3049,7 +3049,7 @@
       "properties": {
         "name": "Schülerbergstr.",
         "line": "M45",
-        "direction": "eastbound",
+        "direction": "hinfahrt",
         "sequence": 5
       },
       "geometry": {
@@ -3065,7 +3065,7 @@
       "properties": {
         "name": "Hügelschanze",
         "line": "M45",
-        "direction": "eastbound",
+        "direction": "hinfahrt",
         "sequence": 6
       },
       "geometry": {
@@ -3081,7 +3081,7 @@
       "properties": {
         "name": "Predigergarten",
         "line": "M45",
-        "direction": "eastbound",
+        "direction": "hinfahrt",
         "sequence": 7
       },
       "geometry": {
@@ -3097,7 +3097,7 @@
       "properties": {
         "name": "Wröhmännerpark",
         "line": "M45",
-        "direction": "eastbound",
+        "direction": "hinfahrt",
         "sequence": 8
       },
       "geometry": {
@@ -3113,7 +3113,7 @@
       "properties": {
         "name": "Moritzstr.",
         "line": "M45",
-        "direction": "eastbound",
+        "direction": "hinfahrt",
         "sequence": 9
       },
       "geometry": {
@@ -3129,7 +3129,7 @@
       "properties": {
         "name": "S+U Rathaus Spandau",
         "line": "M45",
-        "direction": "eastbound",
+        "direction": "hinfahrt",
         "sequence": 10
       },
       "geometry": {
@@ -3145,7 +3145,7 @@
       "properties": {
         "name": "Brunsbütteler Damm/Ruhlebener Str.",
         "line": "M45",
-        "direction": "eastbound",
+        "direction": "hinfahrt",
         "sequence": 11
       },
       "geometry": {
@@ -3161,7 +3161,7 @@
       "properties": {
         "name": "Ruhlebener Str./Grunewaldstr.",
         "line": "M45",
-        "direction": "eastbound",
+        "direction": "hinfahrt",
         "sequence": 12
       },
       "geometry": {
@@ -3177,7 +3177,7 @@
       "properties": {
         "name": "Heidereuterstr.",
         "line": "M45",
-        "direction": "eastbound",
+        "direction": "hinfahrt",
         "sequence": 13
       },
       "geometry": {
@@ -3193,7 +3193,7 @@
       "properties": {
         "name": "Teltower Str.",
         "line": "M45",
-        "direction": "eastbound",
+        "direction": "hinfahrt",
         "sequence": 14
       },
       "geometry": {
@@ -3209,7 +3209,7 @@
       "properties": {
         "name": "Güterbahnhof Ruhleben",
         "line": "M45",
-        "direction": "eastbound",
+        "direction": "hinfahrt",
         "sequence": 15
       },
       "geometry": {
@@ -3225,7 +3225,7 @@
       "properties": {
         "name": "Polizeidirektion 2",
         "line": "M45",
-        "direction": "eastbound",
+        "direction": "hinfahrt",
         "sequence": 16
       },
       "geometry": {
@@ -3241,7 +3241,7 @@
       "properties": {
         "name": "Krematorium Ruhleben",
         "line": "M45",
-        "direction": "eastbound",
+        "direction": "hinfahrt",
         "sequence": 17
       },
       "geometry": {
@@ -3257,7 +3257,7 @@
       "properties": {
         "name": "U Ruhleben",
         "line": "M45",
-        "direction": "eastbound",
+        "direction": "hinfahrt",
         "sequence": 18
       },
       "geometry": {
@@ -3273,7 +3273,7 @@
       "properties": {
         "name": "Machandelweg",
         "line": "M45",
-        "direction": "eastbound",
+        "direction": "hinfahrt",
         "sequence": 19
       },
       "geometry": {
@@ -3289,7 +3289,7 @@
       "properties": {
         "name": "Spandauer Damm/Reichsstr.",
         "line": "M45",
-        "direction": "eastbound",
+        "direction": "hinfahrt",
         "sequence": 20
       },
       "geometry": {
@@ -3305,7 +3305,7 @@
       "properties": {
         "name": "Park Ruhwald",
         "line": "M45",
-        "direction": "eastbound",
+        "direction": "hinfahrt",
         "sequence": 21
       },
       "geometry": {
@@ -3321,7 +3321,7 @@
       "properties": {
         "name": "Meiningenallee",
         "line": "M45",
-        "direction": "eastbound",
+        "direction": "hinfahrt",
         "sequence": 22
       },
       "geometry": {
@@ -3337,7 +3337,7 @@
       "properties": {
         "name": "Kirschenallee",
         "line": "M45",
-        "direction": "eastbound",
+        "direction": "hinfahrt",
         "sequence": 23
       },
       "geometry": {
@@ -3353,7 +3353,7 @@
       "properties": {
         "name": "Kastanienallee",
         "line": "M45",
-        "direction": "eastbound",
+        "direction": "hinfahrt",
         "sequence": 24
       },
       "geometry": {
@@ -3369,7 +3369,7 @@
       "properties": {
         "name": "DRK-Kliniken Westend",
         "line": "M45",
-        "direction": "eastbound",
+        "direction": "hinfahrt",
         "sequence": 25
       },
       "geometry": {
@@ -3385,7 +3385,7 @@
       "properties": {
         "name": "Königin-Elisabeth-Str/Spandauer Damm",
         "line": "M45",
-        "direction": "eastbound",
+        "direction": "hinfahrt",
         "sequence": 26
       },
       "geometry": {
@@ -3401,7 +3401,7 @@
       "properties": {
         "name": "S Westend",
         "line": "M45",
-        "direction": "eastbound",
+        "direction": "hinfahrt",
         "sequence": 27
       },
       "geometry": {
@@ -3417,7 +3417,7 @@
       "properties": {
         "name": "Sophie-Charlotten-Str.",
         "line": "M45",
-        "direction": "eastbound",
+        "direction": "hinfahrt",
         "sequence": 28
       },
       "geometry": {
@@ -3433,7 +3433,7 @@
       "properties": {
         "name": "Klausenerplatz",
         "line": "M45",
-        "direction": "eastbound",
+        "direction": "hinfahrt",
         "sequence": 29
       },
       "geometry": {
@@ -3449,7 +3449,7 @@
       "properties": {
         "name": "Schloss Charlottenburg",
         "line": "M45",
-        "direction": "eastbound",
+        "direction": "hinfahrt",
         "sequence": 30
       },
       "geometry": {
@@ -3465,7 +3465,7 @@
       "properties": {
         "name": "Luisenplatz/Schloss Charlottenburg",
         "line": "M45",
-        "direction": "eastbound",
+        "direction": "hinfahrt",
         "sequence": 31
       },
       "geometry": {
@@ -3481,7 +3481,7 @@
       "properties": {
         "name": "Eosanderstr.",
         "line": "M45",
-        "direction": "eastbound",
+        "direction": "hinfahrt",
         "sequence": 32
       },
       "geometry": {
@@ -3497,7 +3497,7 @@
       "properties": {
         "name": "U Richard-Wagner-Platz",
         "line": "M45",
-        "direction": "eastbound",
+        "direction": "hinfahrt",
         "sequence": 33
       },
       "geometry": {
@@ -3513,7 +3513,7 @@
       "properties": {
         "name": "Warburgzeile",
         "line": "M45",
-        "direction": "eastbound",
+        "direction": "hinfahrt",
         "sequence": 34
       },
       "geometry": {
@@ -3529,7 +3529,7 @@
       "properties": {
         "name": "Otto-Suhr-Allee/Leibnizstr.",
         "line": "M45",
-        "direction": "eastbound",
+        "direction": "hinfahrt",
         "sequence": 35
       },
       "geometry": {
@@ -3545,7 +3545,7 @@
       "properties": {
         "name": "Marchstr.",
         "line": "M45",
-        "direction": "eastbound",
+        "direction": "hinfahrt",
         "sequence": 36
       },
       "geometry": {
@@ -3561,7 +3561,7 @@
       "properties": {
         "name": "U Ernst-Reuter-Platz",
         "line": "M45",
-        "direction": "eastbound",
+        "direction": "hinfahrt",
         "sequence": 37
       },
       "geometry": {
@@ -3577,7 +3577,7 @@
       "properties": {
         "name": "Steinplatz",
         "line": "M45",
-        "direction": "eastbound",
+        "direction": "hinfahrt",
         "sequence": 38
       },
       "geometry": {
@@ -3593,7 +3593,7 @@
       "properties": {
         "name": "S+U Zoologischer Garten/Jebensstr.",
         "line": "M45",
-        "direction": "eastbound",
+        "direction": "hinfahrt",
         "sequence": 39
       },
       "geometry": {
@@ -3609,7 +3609,7 @@
       "properties": {
         "name": "S+U Zoologischer Garten",
         "line": "M45",
-        "direction": "eastbound",
+        "direction": "hinfahrt",
         "sequence": 40
       },
       "geometry": {
@@ -3625,7 +3625,7 @@
       "properties": {
         "name": "Hertzallee",
         "line": "M45",
-        "direction": "eastbound",
+        "direction": "hinfahrt",
         "sequence": 41
       },
       "geometry": {
@@ -3641,7 +3641,7 @@
       "properties": {
         "name": "Hertzallee",
         "line": "M45",
-        "direction": "westbound",
+        "direction": "rueckfahrt",
         "sequence": 1
       },
       "geometry": {
@@ -3657,7 +3657,7 @@
       "properties": {
         "name": "S+U Zoologischer Garten",
         "line": "M45",
-        "direction": "westbound",
+        "direction": "rueckfahrt",
         "sequence": 2
       },
       "geometry": {
@@ -3673,7 +3673,7 @@
       "properties": {
         "name": "S+U Zoologischer Garten/Jebensstr.",
         "line": "M45",
-        "direction": "westbound",
+        "direction": "rueckfahrt",
         "sequence": 3
       },
       "geometry": {
@@ -3689,7 +3689,7 @@
       "properties": {
         "name": "Steinplatz",
         "line": "M45",
-        "direction": "westbound",
+        "direction": "rueckfahrt",
         "sequence": 4
       },
       "geometry": {
@@ -3705,7 +3705,7 @@
       "properties": {
         "name": "U Ernst-Reuter-Platz",
         "line": "M45",
-        "direction": "westbound",
+        "direction": "rueckfahrt",
         "sequence": 5
       },
       "geometry": {
@@ -3721,7 +3721,7 @@
       "properties": {
         "name": "Marchstr.",
         "line": "M45",
-        "direction": "westbound",
+        "direction": "rueckfahrt",
         "sequence": 6
       },
       "geometry": {
@@ -3737,7 +3737,7 @@
       "properties": {
         "name": "Otto-Suhr-Allee/Leibnizstr.",
         "line": "M45",
-        "direction": "westbound",
+        "direction": "rueckfahrt",
         "sequence": 7
       },
       "geometry": {
@@ -3753,7 +3753,7 @@
       "properties": {
         "name": "Warburgzeile",
         "line": "M45",
-        "direction": "westbound",
+        "direction": "rueckfahrt",
         "sequence": 8
       },
       "geometry": {
@@ -3769,7 +3769,7 @@
       "properties": {
         "name": "U Richard-Wagner-Platz",
         "line": "M45",
-        "direction": "westbound",
+        "direction": "rueckfahrt",
         "sequence": 9
       },
       "geometry": {
@@ -3785,7 +3785,7 @@
       "properties": {
         "name": "Eosanderstr.",
         "line": "M45",
-        "direction": "westbound",
+        "direction": "rueckfahrt",
         "sequence": 10
       },
       "geometry": {
@@ -3801,7 +3801,7 @@
       "properties": {
         "name": "Luisenplatz/Schloss Charlottenburg",
         "line": "M45",
-        "direction": "westbound",
+        "direction": "rueckfahrt",
         "sequence": 11
       },
       "geometry": {
@@ -3817,7 +3817,7 @@
       "properties": {
         "name": "Klausenerplatz",
         "line": "M45",
-        "direction": "westbound",
+        "direction": "rueckfahrt",
         "sequence": 12
       },
       "geometry": {
@@ -3833,7 +3833,7 @@
       "properties": {
         "name": "Sophie-Charlotten-Str./S Westend",
         "line": "M45",
-        "direction": "westbound",
+        "direction": "rueckfahrt",
         "sequence": 13
       },
       "geometry": {
@@ -3849,7 +3849,7 @@
       "properties": {
         "name": "Königin-Elisabeth-Str/Spandauer Damm",
         "line": "M45",
-        "direction": "westbound",
+        "direction": "rueckfahrt",
         "sequence": 14
       },
       "geometry": {
@@ -3865,7 +3865,7 @@
       "properties": {
         "name": "DRK-Kliniken Westend",
         "line": "M45",
-        "direction": "westbound",
+        "direction": "rueckfahrt",
         "sequence": 15
       },
       "geometry": {
@@ -3881,7 +3881,7 @@
       "properties": {
         "name": "Kastanienallee",
         "line": "M45",
-        "direction": "westbound",
+        "direction": "rueckfahrt",
         "sequence": 16
       },
       "geometry": {
@@ -3897,7 +3897,7 @@
       "properties": {
         "name": "Kirschenallee",
         "line": "M45",
-        "direction": "westbound",
+        "direction": "rueckfahrt",
         "sequence": 17
       },
       "geometry": {
@@ -3913,7 +3913,7 @@
       "properties": {
         "name": "Meiningenallee",
         "line": "M45",
-        "direction": "westbound",
+        "direction": "rueckfahrt",
         "sequence": 18
       },
       "geometry": {
@@ -3929,7 +3929,7 @@
       "properties": {
         "name": "Park Ruhwald",
         "line": "M45",
-        "direction": "westbound",
+        "direction": "rueckfahrt",
         "sequence": 19
       },
       "geometry": {
@@ -3945,7 +3945,7 @@
       "properties": {
         "name": "Spandauer Damm/Reichsstr.",
         "line": "M45",
-        "direction": "westbound",
+        "direction": "rueckfahrt",
         "sequence": 20
       },
       "geometry": {
@@ -3961,7 +3961,7 @@
       "properties": {
         "name": "Machandelweg",
         "line": "M45",
-        "direction": "westbound",
+        "direction": "rueckfahrt",
         "sequence": 21
       },
       "geometry": {
@@ -3977,7 +3977,7 @@
       "properties": {
         "name": "U Ruhleben",
         "line": "M45",
-        "direction": "westbound",
+        "direction": "rueckfahrt",
         "sequence": 22
       },
       "geometry": {
@@ -3993,7 +3993,7 @@
       "properties": {
         "name": "Krematorium Ruhleben",
         "line": "M45",
-        "direction": "westbound",
+        "direction": "rueckfahrt",
         "sequence": 23
       },
       "geometry": {
@@ -4009,7 +4009,7 @@
       "properties": {
         "name": "Polizeidirektion 2",
         "line": "M45",
-        "direction": "westbound",
+        "direction": "rueckfahrt",
         "sequence": 24
       },
       "geometry": {
@@ -4025,7 +4025,7 @@
       "properties": {
         "name": "Güterbahnhof Ruhleben",
         "line": "M45",
-        "direction": "westbound",
+        "direction": "rueckfahrt",
         "sequence": 25
       },
       "geometry": {
@@ -4041,7 +4041,7 @@
       "properties": {
         "name": "Teltower Str.",
         "line": "M45",
-        "direction": "westbound",
+        "direction": "rueckfahrt",
         "sequence": 26
       },
       "geometry": {
@@ -4057,7 +4057,7 @@
       "properties": {
         "name": "Heidereuterstr.",
         "line": "M45",
-        "direction": "westbound",
+        "direction": "rueckfahrt",
         "sequence": 27
       },
       "geometry": {
@@ -4073,7 +4073,7 @@
       "properties": {
         "name": "Ruhlebener Str./Grunewaldstr.",
         "line": "M45",
-        "direction": "westbound",
+        "direction": "rueckfahrt",
         "sequence": 28
       },
       "geometry": {
@@ -4089,7 +4089,7 @@
       "properties": {
         "name": "Brunsbütteler Damm/Ruhlebener Str.",
         "line": "M45",
-        "direction": "westbound",
+        "direction": "rueckfahrt",
         "sequence": 29
       },
       "geometry": {
@@ -4105,7 +4105,7 @@
       "properties": {
         "name": "S+U Rathaus Spandau",
         "line": "M45",
-        "direction": "westbound",
+        "direction": "rueckfahrt",
         "sequence": 30
       },
       "geometry": {
@@ -4121,7 +4121,7 @@
       "properties": {
         "name": "Moritzstr.",
         "line": "M45",
-        "direction": "westbound",
+        "direction": "rueckfahrt",
         "sequence": 31
       },
       "geometry": {
@@ -4137,7 +4137,7 @@
       "properties": {
         "name": "Wröhmännerpark",
         "line": "M45",
-        "direction": "westbound",
+        "direction": "rueckfahrt",
         "sequence": 32
       },
       "geometry": {
@@ -4153,7 +4153,7 @@
       "properties": {
         "name": "Predigergarten",
         "line": "M45",
-        "direction": "westbound",
+        "direction": "rueckfahrt",
         "sequence": 33
       },
       "geometry": {
@@ -4169,7 +4169,7 @@
       "properties": {
         "name": "Hügelschanze",
         "line": "M45",
-        "direction": "westbound",
+        "direction": "rueckfahrt",
         "sequence": 34
       },
       "geometry": {
@@ -4185,7 +4185,7 @@
       "properties": {
         "name": "Schülerbergstr.",
         "line": "M45",
-        "direction": "westbound",
+        "direction": "rueckfahrt",
         "sequence": 35
       },
       "geometry": {
@@ -4201,7 +4201,7 @@
       "properties": {
         "name": "Klinkeplatz",
         "line": "M45",
-        "direction": "westbound",
+        "direction": "rueckfahrt",
         "sequence": 36
       },
       "geometry": {
@@ -4217,7 +4217,7 @@
       "properties": {
         "name": "Mögeldorfer Weg",
         "line": "M45",
-        "direction": "westbound",
+        "direction": "rueckfahrt",
         "sequence": 37
       },
       "geometry": {
@@ -4233,7 +4233,7 @@
       "properties": {
         "name": "Cautiusstr.",
         "line": "M45",
-        "direction": "westbound",
+        "direction": "rueckfahrt",
         "sequence": 38
       },
       "geometry": {
@@ -4249,7 +4249,7 @@
       "properties": {
         "name": "Johannesstift",
         "line": "M45",
-        "direction": "westbound",
+        "direction": "rueckfahrt",
         "sequence": 39
       },
       "geometry": {
