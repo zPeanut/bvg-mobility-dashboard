@@ -23,7 +23,7 @@ export default function transitMap() {
                 zoom:       16,
                 minZoom:    9.5,
                 maxZoom:    18,
-                // Approximate Berlin and the surrounding commuter belt.
+                // berlin + speckgürtel
                 maxBounds: [
                     [12.88, 52.22],
                     [13.95, 52.81],

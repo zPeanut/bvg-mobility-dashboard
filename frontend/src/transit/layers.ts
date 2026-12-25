@@ -180,7 +180,9 @@ export function installLayers(map: maplibregl.Map, route: Route) {
 
             map.flyTo({
                 center: [lng, lat],
-                zoom: Math.max(map.getZoom(), 16)
+                zoom: Math.max(map.getZoom(), 16),
+                minZoom: 14,
+                speed: 3
             });
 
             stopPopup.setLngLat([lng, lat]);
