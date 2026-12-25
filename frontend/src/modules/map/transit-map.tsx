@@ -21,10 +21,19 @@ export default function transitMap() {
                 style:      "https://tiles.openfreemap.org/styles/positron",
                 center:     [13.325, 52.512], // ernst-reuter-platz
                 zoom:       16,
-                minZoom:    6,
-                maxZoom:    18
+                minZoom:    9.5,
+                maxZoom:    18,
+                // Approximate Berlin and the surrounding commuter belt.
+                maxBounds: [
+                    [12.88, 52.22],
+                    [13.95, 52.81],
+                ],
+                maxPitch:   0,
+                dragRotate: false,
             });
 
+            map.touchZoomRotate.disableRotation();
+            map.keyboard.disableRotation();
             map.addControl(new maplibregl.NavigationControl({ showCompass: false }), "bottom-right");
 
             const observer = new ResizeObserver(() => {
