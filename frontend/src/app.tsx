@@ -1,16 +1,19 @@
 import { useState } from "react";
 import {Layers, PanelRightOpen} from "lucide-react";
 
-import Header from "./modules/layout/header.tsx";
-import Sidebar from "./modules/layout/sidebar.tsx";
-import TransitMap from "./modules/map/transit-map.tsx";
+import Header from "./modules/layout/header";
+import Sidebar from "./modules/layout/sidebar";
+import TransitMap from "./modules/map/transit-map";
+import { useTransit } from "./transit/store.ts";
 
 export default function app() {
     const [open, setOpen] = useState(true);
 
+    const status = useTransit( (state) => state.status );
+
     return (
         <div className="app">
-            <Header status="Simulation"/>
+            <Header status={status}/>
 
             <main className="app-main">
                 <div className = "map-wrapper">
