@@ -1,6 +1,6 @@
 import { PanelRightClose } from "lucide-react";
-import VehicleList from "../vehicles/vehicle-list";
-import MetroBusIcon from "../icons/metrobus.tsx";
+import VehicleList from "../../vehicles/vehicle-list.tsx";
+import MetroBusIcon from "../../icons/metrobus.tsx";
 
 
 export default function sidebar({ onClose }: { onClose: () => void }) {

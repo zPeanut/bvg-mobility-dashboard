@@ -1,6 +1,18 @@
-import type { FeatureCollection, LineString, Point } from "geojson";
+import type { Feature, FeatureCollection, LineString, Point } from "geojson";
 
 export type Route = FeatureCollection<LineString | Point>;
+
+export type Direction = "hinfahrt" | "rueckfahrt";
+
+export interface StopProperties {
+    name:       string;
+    line:       string;
+    direction:  Direction;
+    sequence:   number;
+}
+
+export type Stop = Feature<Point, StopProperties>;
+export type stopsByDirection = Record<Direction, Stop[]>;
 
 export interface vehicleProperties {
     id:             string | number;

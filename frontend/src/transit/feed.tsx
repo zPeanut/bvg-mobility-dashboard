@@ -2,6 +2,7 @@ import type { Map } from "maplibre-gl";
 import { installLayers, publish } from "./layers";
 import { useTransit } from "./store.ts";
 import type { Positions, Route} from "./types.ts";
+import { extractStops } from "./stops.ts";
 
 
 async function read<T>(path: string, signal: AbortSignal): Promise<T> {
@@ -28,6 +29,9 @@ export function connect(map: Map) {
         if (signal.aborted) {
             return;
         }
+
+        const stops = extractStops(route);
+        useTransit.setState({ stops });
 
         unsubscribe = installLayers(map, route);
 

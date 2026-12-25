@@ -2,7 +2,7 @@ import { useState } from "react";
 import {Layers, PanelRightOpen} from "lucide-react";
 
 import Header from "./modules/layout/header";
-import Sidebar from "./modules/layout/sidebar";
+import Sidebar from "./modules/layout/sidebar/sidebar.tsx";
 import TransitMap from "./modules/map/transit-map";
 import { useTransit } from "./transit/store.ts";
 
