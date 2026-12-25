@@ -16,10 +16,32 @@
 }
 
 /* ---------------------------------------- */
+/* ExpressBus icon                          */
+/* ---------------------------------------- */
+
+.expressbus-icon {
+    display: inline-block;
+    flex-shrink: 0;
+
+    width: 16px;
+    height: 16px;
+
+    object-fit: contain;
+
+    user-select: none;
+    pointer-events: none;
+}
+
+/* ---------------------------------------- */
 /* Line card                                */
 /* ---------------------------------------- */
 
 .line-card .metrobus-icon {
+    width: 46px;
+    height: 46px;
+}
+
+.line-card .expressbus-icon {
     width: 46px;
     height: 46px;
 }
@@ -33,6 +55,11 @@
     height: 19px;
 }
 
+.vehicle-row .expressbus-icon {
+    width: 19px;
+    height: 19px;
+}
+
 /* ---------------------------------------- */
 /* Vehicle popup                            */
 /* ---------------------------------------- */
@@ -42,11 +69,21 @@
     height: 20px;
 }
 
+.popup-icon .expressbus-icon {
+    width: 20px;
+    height: 20px;
+}
+
 /* ---------------------------------------- */
 /* Map vehicle                              */
 /* ---------------------------------------- */
 
 .vehicle-pin .metrobus-icon {
+    width: 25px;
+    height: 25px;
+}
+
+.vehicle-pin .expressbus-icon {
     width: 25px;
     height: 25px;
 }

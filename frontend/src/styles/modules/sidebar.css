@@ -35,15 +35,13 @@
     letter-spacing: -1px;
 }
 
-
-
 .line-card {
     position: relative;
     isolation: isolate;
     overflow: hidden;
     flex-shrink: 0;
     border-radius: 11px;
-    background: #ffd4b5;
+    background: var(--color-metrobus-light);
     color: #242319;
     padding: 15px 18px 19px;
     font-family: var(--font-transitbold), Arial, sans-serif;
@@ -278,4 +276,37 @@
     height: 2px;
 
     background-color: var(--color-bvg-yellow);
+}
+
+/* ---------------------------------------- */
+/* Line statistics                          */
+/* ---------------------------------------- */
+
+.line-statistics {
+    display: flex;
+
+    margin-top: var(--spacing-2xl);
+}
+
+.line-statistic {
+    display: flex;
+    flex-direction: column;
+
+    flex: 1;
+
+    gap: var(--spacing-xs);
+}
+
+.statistic-label {
+    font-family: var(--font-neue), Arial, sans-serif;
+    font-size: var(--font-size-sm);
+
+    color: var(--color-text-secondary);
+}
+
+.statistic-value {
+    font-family: var(--font-neue), Arial, sans-serif;
+    font-size: var(--font-size-2xl);
+
+    color: var(--color-text-primary);
 }
