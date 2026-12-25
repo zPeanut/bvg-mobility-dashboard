@@ -1,4 +1,5 @@
 import { PanelRightClose } from "lucide-react";
+import MetroBusIcon from "../icons/metrobus.tsx";
 
 export default function sidebar({ onClose }: { onClose: () => void }) {
     return(
@@ -21,7 +22,7 @@ export default function sidebar({ onClose }: { onClose: () => void }) {
           <section className="line-card">
               <div className="line-card-header">
                   <div className="line-identity">
-                      <img className="line-icon" src="/svg/logo-metro.svg" alt=""/> {/* this will later be dynamic */}
+                      <MetroBusIcon /> {/* this will later be dynamic */}
                       <h3 className="line-number">M45</h3>
                       <span className="line-type">MetroBus</span>
                   </div>
