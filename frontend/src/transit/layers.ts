@@ -3,6 +3,7 @@ import { useTransit } from "./store";
 import { createVehicleMarkers } from "./vehicles";
 import { cssValue, cssNumber } from "./styles";
 import { vehicleKey } from "./types";
+import { createStopCard } from "./stop-card";
 import { createBusCard } from "./bus-card";
 import type { Positions, Route } from "./types";
 
@@ -87,12 +88,19 @@ export function installLayers(map: maplibregl.Map, route: Route) {
     drawRoute(map);
     drawStops(map);
 
+    const stopCard = createStopCard();
+    const dot = document.createElement("span");
+    dot.className = "chosen-stop";
+    const stopMarker = new maplibregl.Marker({ element: dot });
+
     const stopPopup = new maplibregl.Popup({
-        offset: 16,
+        offset: 20,
+        maxWidth: "min(280px, 85vw)",
         className: "stop-popup",
         closeOnClick: false,
     });
 
+    stopPopup.setDOMContent(stopCard.element);
     stopPopup.on("close", () => {
         useTransit.setState({
             selectedStop: null,
@@ -106,7 +114,7 @@ export function installLayers(map: maplibregl.Map, route: Route) {
     // Initialize popup
 
     const popup = new maplibregl.Popup({
-        offset: 40,
+        offset: 20,
         className: "bus-popup",
         maxWidth: "min(280px, 85vw)",
         closeOnClick: false,
@@ -157,6 +165,7 @@ export function installLayers(map: maplibregl.Map, route: Route) {
 
 
             if (!selectedStop) {
+                stopMarker.remove();
                 if (stopPopup.isOpen()) {
                     stopPopup.remove();
                 }
@@ -166,18 +175,15 @@ export function installLayers(map: maplibregl.Map, route: Route) {
 
             const [lng, lat] = selectedStop.geometry.coordinates;
 
-            const { name, sequence } = selectedStop.properties;
+            stopCard.update(selectedStop);
+            stopMarker.setLngLat([lng, lat]).addTo(map);
 
             map.flyTo({
                 center: [lng, lat],
                 zoom: Math.max(map.getZoom(), 16)
             });
 
-            stopPopup
-                .setLngLat([lng, lat])
-                .setText(
-                    `${name} · Stop ${sequence}`
-                );
+            stopPopup.setLngLat([lng, lat]);
 
             if (!stopPopup.isOpen()) {
                 stopPopup.addTo(map);
@@ -229,6 +235,8 @@ export function installLayers(map: maplibregl.Map, route: Route) {
         popup.remove();
 
         stopPopup.remove();
+        stopMarker.remove();
+        stopCard.destroy();
     };
 }
 

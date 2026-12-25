@@ -136,3 +136,80 @@
 .bus-details .late { color: #885400; }
 .bus-details .early { color: #176397; }
 .bus-details .on-time { color: #14682b; }
+
+/* Selected station */
+.chosen-stop {
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    border: 3px solid #252922;
+    background: #c7c7c7;
+    outline: 2px solid #c7c7c7;
+    box-shadow: 0 0 0 2px #282419;
+    pointer-events: none;
+}
+
+.stop-popup .maplibregl-popup-content {
+    width: 280px;
+    max-width: 100%;
+    padding: 14px;
+    border: 1px solid var(--color-border);
+    border-radius: 10px;
+    background: var(--color-sidebar);
+    color: var(--color-text-primary);
+    box-shadow: 0 8px 26px #0005;
+    font: 13px/1.35 var(--font-neue), Arial, sans-serif;
+}
+
+.stop-popup .maplibregl-popup-close-button {
+    top: 10px;
+    right: 10px;
+    width: 26px;
+    height: 26px;
+    border-radius: 6px;
+    color: var(--color-text-secondary);
+    font: 21px/1 Arial, sans-serif;
+}
+
+.stop-popup[class*="anchor-bottom"] .maplibregl-popup-tip {
+    border-top-color: var(--color-sidebar);
+}
+
+.stop-popup[class*="anchor-top"] .maplibregl-popup-tip {
+    border-bottom-color: var(--color-sidebar);
+}
+
+.stop-heading {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding-right: 24px;
+}
+
+.stop-pin {
+    display: grid;
+    place-items: center;
+    flex: 0 0 35px;
+    height: 35px;
+    border-radius: 7px;
+    background: #c7c7c7;
+    color: #282819;
+}
+
+.stop-heading small {
+    display: block;
+    font-size: 12px;
+    line-height: 1;
+    color: var(--color-text-secondary);
+}
+
+.stop-heading h3 {
+    margin: 2px 0 0;
+    font: 700 20px/1.1 var(--font-neue), Arial, sans-serif;
+    overflow-wrap: anywhere;
+}
+
+.stop-detail {
+    margin-top: 12px;
+    color: var(--color-text-secondary);
+}
