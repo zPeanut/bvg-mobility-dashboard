@@ -33,7 +33,7 @@ export default function StopList() {
                       Towards {directionEnd(stops.hinfahrt)}
                   </option>
 
-                  <option value="rückfahrt">
+                  <option value="rueckfahrt">
                       Towards {directionEnd(stops.rueckfahrt)}
                   </option>
               </select>

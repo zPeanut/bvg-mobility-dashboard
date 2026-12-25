@@ -117,7 +117,7 @@
 }
 
 .stop-row[aria-pressed="true"] {
-    background-color: var(--color-surface);
+    background-color: var(--color-hover);
 
     color: var(--color-route);
 }
