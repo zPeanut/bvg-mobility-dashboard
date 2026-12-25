@@ -74,10 +74,7 @@ function drawStops(map: maplibregl.Map) {
     });
 }
 
-export function installLayers(
-    map: maplibregl.Map,
-    route: Route
-) {
+export function installLayers(map: maplibregl.Map, route: Route) {
     // Register route source
 
     map.addSource("route", {
@@ -89,6 +86,18 @@ export function installLayers(
 
     drawRoute(map);
     drawStops(map);
+
+    const stopPopup = new maplibregl.Popup({
+        offset: 16,
+        className: "stop-popup",
+        closeOnClick: false,
+    });
+
+    stopPopup.on("close", () => {
+        useTransit.setState({
+            selectedStop: null,
+        });
+    });
 
     // Initialize vehicle markers
 
@@ -106,11 +115,7 @@ export function installLayers(
     const card = createBusCard();
     popup.setDOMContent(card.element);
 
-    popup.on("close", () => {
-        useTransit.setState({
-            selected: null,
-        });
-    });
+    popup.on("close", () => { useTransit.setState({ selected: null }) });
 
     // Subscribe to vehicle updates
 
@@ -120,9 +125,7 @@ export function installLayers(
 
             vehicles.update(frame, selected);
 
-            const match = frame.features.find(
-                (feature) => vehicleKey(feature.properties) === selected
-            );
+            const match = frame.features.find((feature) => vehicleKey(feature.properties) === selected);
 
             if (!match) {
                 if (popup.isOpen()) {
@@ -147,16 +150,89 @@ export function installLayers(
         }
     );
 
+    const unsubscribeStops = useTransit.subscribe(
+        ({ selectedStop }, previous) => {
+
+            if (selectedStop === previous.selectedStop) return;
+
+
+            if (!selectedStop) {
+                if (stopPopup.isOpen()) {
+                    stopPopup.remove();
+                }
+
+                return;
+            }
+
+            const [lng, lat] = selectedStop.geometry.coordinates;
+
+            const { name, sequence } = selectedStop.properties;
+
+            map.flyTo({
+                center: [lng, lat],
+                zoom: Math.max(map.getZoom(), 16)
+            });
+
+            stopPopup
+                .setLngLat([lng, lat])
+                .setText(
+                    `${name} · Stop ${sequence}`
+                );
+
+            if (!stopPopup.isOpen()) {
+                stopPopup.addTo(map);
+            }
+        }
+    );
+
+    map.on("click", "stops", event => {
+
+        const properties = event.features?.[0]?.properties;
+
+        if (!properties) return;
+
+        const direction: unknown = properties.direction;
+        if (direction !== "hinfahrt" && direction !== "rueckfahrt") return;
+
+
+        const { stops } = useTransit.getState();
+
+        const stop = stops[direction].find(item => item.properties.sequence === Number(properties.sequence));
+
+        if (!stop) return;
+
+
+        useTransit.setState({
+            selectedStop: stop,
+            selected: null,
+            direction,
+        });
+    });
+
+    map.on("mouseenter", "stops", () => {
+        map.getCanvas().style.cursor = "pointer";
+    });
+
+    map.on("mouseleave", "stops", () => {
+        map.getCanvas().style.cursor = "";
+    });
+
     // Cleanup
 
     return () => {
         unsubscribe();
 
+        unsubscribeStops();
+
         vehicles.remove();
 
         popup.remove();
+
+        stopPopup.remove();
     };
 }
+
+
 
 export function publish(frame: Positions, status: string) {
     const features = frame.features.filter(

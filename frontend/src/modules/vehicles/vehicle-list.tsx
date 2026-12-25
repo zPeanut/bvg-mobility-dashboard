@@ -18,7 +18,7 @@ export default function vehicleList() {
 
                   return (
                       <li key={key}>
-                          <button className="vehicle-row" aria-pressed={selected === key} onClick={() => useTransit.setState({selected: key})}>
+                          <button className="vehicle-row" aria-pressed={selected === key} onClick={() => useTransit.setState({selected: key, selectedStop: null})}>
                               <span>{properties.vehicle_id ?? "M45-" + key}</span>
                               <span className="vehicle-delay">{delayLabel(properties.delay)}</span>
                           </button>

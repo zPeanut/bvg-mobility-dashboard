@@ -3,11 +3,14 @@ import VehicleList from "../../vehicles/vehicle-list.tsx";
 import MetroBusIcon from "../../icons/metrobus.tsx";
 import { useState } from "react";
 import StopList from "./stop-list.tsx";
+import {useTransit} from "../../../transit/store.ts";
 
 
 export default function Sidebar({ onClose }: { onClose: () => void }) {
 
     const [tab, setTab] = useState<"vehicles" | "stops">("vehicles");
+
+    const stopCount = useTransit(state => state.stops[state.direction].length);
 
     return(
       <aside className="sidebar">
@@ -48,6 +51,15 @@ export default function Sidebar({ onClose }: { onClose: () => void }) {
                   </div>
               </div>
           </section>
+
+          {/* Line statistics */}
+
+          <div className="line-statistics">
+              <div className="line-statistic">
+                  <span className="statistic-label">Stops</span>
+                  <span className="statistic-value">{stopCount}</span>
+              </div>
+          </div>
 
           {/* Line information tabs */}
 

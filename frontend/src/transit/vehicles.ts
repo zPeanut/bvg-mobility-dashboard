@@ -46,6 +46,7 @@ function createVehicleElement(id: string) {
 
         useTransit.setState({
             selected: id,
+            selectedStop: null,
         });
     });
 
