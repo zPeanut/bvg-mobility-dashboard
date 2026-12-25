@@ -30,17 +30,17 @@
     /* Vehicle status colors                    */
     /* ---------------------------------------- */
 
-    --color-on-time: #008a25;
-    --color-delayed: #cc0000;
-    --color-early: #55aadd;
-    --color-unknown: #94a3b8;
+    --color-on-time: #008405;
+    --color-delayed: #ba0000;
+    --color-early: #64b5f6;
+    --color-unknown: #fce3c2;
 
     /* ---------------------------------------- */
     /* Layout                                   */
     /* ---------------------------------------- */
 
     --header-height: 76px;
-    --sidebar-width: 420px;
+    --sidebar-width: 380px;
 
     /* ---------------------------------------- */
     /* Spacing                                  */
@@ -79,4 +79,5 @@
 
     --transition-fast: 150ms ease;
     --transition-normal: 250ms ease;
+
 }

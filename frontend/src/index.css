@@ -7,8 +7,12 @@
 @import "styles/modules/map.css";
 
 @import "./styles/ui/layout.css";
+@import "./styles/ui/vehicle-list.css";
 
 @import "./styles/variables.css";
 @import "./styles/fonts.css";
 @import "./styles/global.css";
+@import "./styles/icons.css";
+
+@import "./styles/map/layers.css";
 

@@ -64,3 +64,19 @@
     font-family: var(--font-neue), Arial, sans-serif;
     font-size: 11px;
 }
+
+.map-container .maplibregl-popup-content {
+    font-family: var(--font-neue);
+    font-size: var(--font-size-sm);
+
+    color: var(--color-text-primary);
+    background: var(--color-surface);
+
+    border-radius: var(--radius-md);
+    padding: var(--spacing-lg)
+    var(--spacing-3xl)
+    var(--spacing-lg)
+    var(--spacing-lg);
+
+    box-shadow: var(--shadow-md);
+}

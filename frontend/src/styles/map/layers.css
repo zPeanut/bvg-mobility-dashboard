@@ -1,0 +1,85 @@
+:root {
+    /* ---------------------------------------- */
+    /* Route                                    */
+    /* ---------------------------------------- */
+
+    --route-color: var(--color-route);
+    --route-width: 5px;
+
+    --route-outline-color: var(--color-surface);
+    --route-outline-width: 9px;
+
+    /* ---------------------------------------- */
+    /* Stops                                    */
+    /* ---------------------------------------- */
+
+    --stop-radius: 4px;
+    --stop-color: var(--color-surface);
+
+    --stop-border-color: var(--color-route);
+    --stop-border-width: 2.5px;
+}
+
+/* ---------------------------------------- */
+/* Vehicle marker                           */
+/* ---------------------------------------- */
+
+.vehicle-pin {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 32px;
+    height: 32px;
+
+    padding: 0;
+    border: none;
+
+    border-radius: 50%;
+
+    background-color: var(--color-unknown);
+
+    box-shadow: 0 2px 6px #0008;
+
+    cursor: pointer;
+    pointer-events: auto;
+
+    transition: box-shadow var(--transition-fast);
+}
+
+/* ---------------------------------------- */
+/* Vehicle status                           */
+/* ---------------------------------------- */
+
+.vehicle-pin.on-time {
+    background-color: var(--color-on-time);
+}
+
+.vehicle-pin.late {
+    background-color: var(--color-delayed);
+}
+
+.vehicle-pin.early {
+    background-color: var(--color-early);
+}
+
+.vehicle-pin.unknown {
+    background-color: var(--color-unknown);
+}
+
+/* ---------------------------------------- */
+/* Vehicle interactions                     */
+/* ---------------------------------------- */
+
+.vehicle-pin:hover,
+.vehicle-pin.selected {
+    z-index: 1;
+
+    box-shadow:
+            0 0 0 3px #ffffff66,
+            0 3px 9px #0006;
+}
+
+.vehicle-pin:focus-visible {
+    outline: 3px solid white;
+}

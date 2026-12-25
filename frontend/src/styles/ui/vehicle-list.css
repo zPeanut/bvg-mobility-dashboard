@@ -1,0 +1,38 @@
+.vehicle-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.vehicle-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    width: 100%;
+    padding: var(--spacing-lg) var(--spacing-sm);
+
+    border: 0;
+    border-bottom: 1px solid var(--color-border);
+
+    background: transparent;
+    color: var(--color-text-primary);
+
+    font: inherit;
+    cursor: pointer;
+}
+
+.vehicle-row:hover {
+    background: var(--color-hover);
+}
+
+.vehicle-row[aria-pressed="true"] {
+    background: var(--color-surface);
+    box-shadow: inset 3px 0 var(--color-route);
+}
+
+.vehicle-delay {
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-sm);
+    font-variant-numeric: tabular-nums;
+}

@@ -2,6 +2,7 @@ import { useEffect, useRef } from "react";
 
 import * as maplibregl from "maplibre-gl";
 import workerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url";
+import { connect } from "../../transit/feed";
 
 maplibregl.setWorkerUrl(workerUrl);
 
@@ -31,10 +32,14 @@ export default function transitMap() {
             });
             observer.observe(element);
 
-            // TODO: stream transit data here
+            let disconnect: () => void = () => {};
+
+            map.once("load", () => {
+                disconnect = connect(map);
+            });
 
             return () => {
-                // disconnect streaming source here
+                disconnect();
                 observer.disconnect();
                 map.remove();
             };
