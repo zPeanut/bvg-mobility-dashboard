@@ -20,13 +20,25 @@ export default function sidebar({ onClose }: { onClose: () => void }) {
 
           <section className="line-card">
               <div className="line-card-header">
-                  <h3 className="line-number">M45</h3>  {/* this will later be dynamic */}
-                  <span className="line-type">MetroBus</span>
+                  <div className="line-identity">
+                      <img className="line-icon" src="/svg/logo-metro.svg" alt=""/> {/* this will later be dynamic */}
+                      <h3 className="line-number">M45</h3>
+                      <span className="line-type">MetroBus</span>
+                  </div>
               </div>
 
-              <p className="line-route">
-                  Johannesstift → Hertzallee
-              </p>
+              <div className="line-route">
+                  <div className="line-station line-station-start">
+                      <span className="station-dot"/>
+                      <span className="station-name">Spandau Johannesstift</span>
+                  </div>
+
+                  <div className="line-station line-station-end">
+                      <span className="station-dot"/>
+                      <span className="station-name">Hertzallee</span>
+                      <span className="station-via">{" "}via S+U Zoologischer Garten</span>
+                  </div>
+              </div>
           </section>
 
           {/* Vehicle section */}
